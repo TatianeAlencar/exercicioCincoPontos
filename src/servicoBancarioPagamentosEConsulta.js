@@ -4,9 +4,7 @@ Cada pagamento terá as propriedades: Código de Barras, Empresa e Valor. Quando
 for maior que 100.00, o pagamento também terá a propriedade 'categoria' preenchida pela função como 'cara', 
 caso contrário, a propriedade 'categoria' será preenchida pela função como 'padrão'. O método de consultar trará 
 apenas o último pagamento.*/
-  
- 
-     
+   
   export default class ServicoBancarioPagamentosEConsulta {
   #pagamentos
   

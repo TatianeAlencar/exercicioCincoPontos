@@ -9,7 +9,7 @@
      categoria: 'cara'
   }*/
 
-     import ServicoBancarioPagamentosEConsulta from '../src/servicoBancarioPagamentosEConsulta.js';
+import ServicoBancarioPagamentosEConsulta from '../src/servicoBancarioPagamentosEConsulta.js';
 import assert from 'node:assert';
 
 describe('Classe de Servico de Pagamento Bancário', () => {
